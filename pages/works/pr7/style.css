@@ -1,0 +1,84 @@
+.p1 {
+text-align: right;
+}
+.p2 {
+    text-indent: 2%;
+}
+.p3 {
+line-height: 20px;
+}
+img {
+    height: 10%;
+    width: 5%;
+    vertical-align: top;
+}
+.p5 {
+    word-spacing: 6px;
+}
+.p6 {
+    letter-spacing: 6px;
+}
+.p7 {
+    white-space:pre-line;
+}
+.p8 {
+    tab-size: 16;
+}
+.p9 {
+    text-transform: uppercase;
+}
+.p10 {
+    direction: rtl;
+}
+#one {
+    unicode-bidi: bidi-override;
+}
+#two {
+    text-decoration: line-through;
+}
+#three:first-letter {
+    font-size: 2em;
+    margin-right: 2px; 
+    color: #EE9966;
+    font-weight: bold;
+    text-shadow: -1px -1px 1px white, 1px 1px 1px #9E9D99; 
+}
+#three:first-line{
+    color: #EE9966;
+}
+#four {
+    quotes:'«' '»';;
+}
+#five {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#six {
+    font-style: italic;
+}
+#seven {
+    font-variant: small-caps; 
+}
+#eight {
+    font-weight: bolder;
+}
+#nine {
+    font-size: 120%;
+}
+#ten {
+    font: italic bold 14px/1.5 Times, 'New Century Schoolbook', serif;
+}
+#eleven:first-letter {
+    font-size: 48px;
+    margin-right: 2px; 
+    color: #4400ff;
+    font-weight: bold;
+    text-shadow: -1px -1px 1px white, 1px 1px 1px #9E9D99; 
+    font-style: italic;
+}
+#eleven {
+    color: #4400ff;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+}
+

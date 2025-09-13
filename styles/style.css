@@ -1,0 +1,106 @@
+* {
+    color: white;
+}
+body {
+    background: url(../img/IMG_2763.jpeg);
+    background-size: cover
+}
+.prew {
+    width: 250px;
+    height: 200px;    
+}
+.new1 {
+    background: url("../img/allure_album.webp");  
+    background-position: center; 
+    background-size: cover;
+}
+.new2 {
+    background: url("../img/no-image2.png");
+    background-position: center; 
+    background-size: cover;
+}
+.new3 {
+    background: url("../img/no-image2.png");
+    background-position: center; 
+    background-size: cover;
+}
+h1 {
+    font-size: 24px;
+}
+h2 {
+    font-size: 20px;
+}
+h3 {
+    font-size: 18px;
+}
+ul li {
+    display: inline-block;
+}
+li {
+    padding: 10px;
+}
+* {
+    font-size: 16px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.pfp {
+    background: url(../img/allure_main.jpg);
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+}
+.content {
+    display: flex;
+}
+.content main {
+    width: 70%;
+}
+.content aside {
+    width: 30%;
+    margin-left: 70%;
+}
+.skimg1{
+    background: url(../img/image.png);
+    background-size: cover;
+    width: 150px;
+    height: 50px;
+    background-position: center; 
+    background-size: cover;
+}
+.skimg2{
+    background: url(../img/image.png);
+    background-size: cover;
+    width: 150px;
+    height: 50px;
+    background-position: center; 
+    background-size: cover;
+}
+.skimg3{
+    background: url(../img/image.png);
+    background-size: cover;
+    width: 150px;
+    height: 50px;
+    background-position: center; 
+    background-size: cover;
+}
+.skills {
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.skill1 {
+    margin: auto;
+}
+.skill2 {
+    margin: auto;
+}
+.skill3 {
+    margin: auto;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(49, 56, 56);
+}

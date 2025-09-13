@@ -1,0 +1,104 @@
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: white;
+    margin: 0;
+    padding: 0;
+  }
+  .container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 32px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px 24px;
+    justify-content: center;
+  }
+  .card {
+    background: whitesmoke;
+    border-radius: 20px;
+    width: 270px;
+    padding: 24px 16px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .card img {
+    width: 180px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 16px;
+  }
+  .price-row {
+    width: 100%;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .price {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #222;
+  }
+  .old-price {
+    font-size: 1rem;
+    color: #bdbdbd;
+    text-decoration: line-through;
+  }
+  .discount {
+    font-size: 1rem;
+    color: #b76e79;
+    font-weight: 700;
+  }
+  .title {
+    font-size: 1.1rem;
+    color: #222;
+    margin-bottom: 2px;
+    font-weight: 500;
+    width: 100%;
+    text-align: left;
+  }
+  .brand {
+    font-size: 1rem;
+    color: #888;
+    margin-bottom: 8px;
+    width: 100%;
+    text-align: left;
+  }
+  .rating-row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: auto;
+    width: 100%;
+  }
+  .stars {
+    color: #ffc107;
+    font-size: 1.1rem;
+  }
+  .reviews {
+    color: #888;
+    font-size: 0.95rem;
+    margin-left: 2px;
+  }
+  @media (max-width: 900px) {
+    .container {
+      gap: 24px 8px;
+    }
+    .card {
+      width: 45vw;
+      min-width: 220px;
+      max-width: 320px;
+    }
+  }
+  @media (max-width: 600px) {
+    .container {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .card {
+      width: 90vw;
+      min-width: 0;
+    }
+  }

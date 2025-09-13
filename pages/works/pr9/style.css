@@ -1,0 +1,112 @@
+.line li {
+    display: inline-block;
+    background-color: gainsboro;
+    margin: 20px;
+    padding: 20px;
+}
+.links a {
+    display: block;
+    background-color: blue;
+    margin: 10px;
+    margin-right: 90%;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+.blocks div {
+    display: inline;
+    background-color: red;
+    margin: 20px; 
+    padding: 10px;
+}
+.blocks {
+    margin-top: 20px;
+
+}
+.blocks .none {
+    display: none;
+}
+.links-markers {
+    background-color: black;
+    margin-right: 92%;
+    margin-top: 25px;
+}
+.links-markers a {
+    display: list-item;
+    color: white;
+    margin-top: 10px;
+    margin-left: 5px;
+}
+.post1 {
+    margin-top: 10px;
+    background-color: brown;
+    padding: 10px;
+    color: white;
+}
+.post1 .image {
+    background-image: url(./media/weather-sun.jpg);
+    width:115px;
+    height: 100px;
+    background-size: cover;
+    float: left;
+    border: 3px;
+    border-style: dashed;
+    border-color: black;
+    margin-right: 5px;
+}
+
+.post2 .image {
+    background-image: url(./media/weather-sun.jpg);
+    width:115px;
+    height: 100px;
+    background-size: cover;
+    float: right;
+    border: 3px;
+    border-style: dashed;
+    border-color: black;
+    margin-left: 5px;
+}
+.post2 {
+    margin-top: 10px;
+    background-color: brown;
+    padding: 10px;
+    color: white;
+}
+.weather li{
+    display: inline-block;
+    margin: 10px;
+    padding: 15px;
+    background-color: cornflowerblue;
+}
+.images div{
+    display: inline-block;
+}
+.weather .images  div .img1{
+    background-image: url(./media/weather-sun.jpg);
+    width:115px;
+    height: 100px;
+    background-size: cover;
+    margin: 10px;
+    padding: 15px;
+}
+.weather .images div .img2{
+    background-image: url(./media/weather-snow.jpg);
+    width:115px;
+    height: 100px;
+    background-size: cover;
+    margin: 10px;
+    padding: 15px;
+}
+.weather .images div .img3{
+    background-image: url(./media/weather-blizzard.jpg);
+    width:115px;
+    height: 100px;
+    background-size: cover;
+    margin: 10px;
+    padding: 15px;
+}
+.temperature div {
+    display: inline-block;
+    margin-left: 45px; 
+    padding: 10px;
+}

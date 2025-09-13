@@ -1,0 +1,77 @@
+@font-face {
+  font-family: "Outfit";
+  src:url("../pr18/fonts/Outfit-Medium.ttf") format("opentype") 
+}
+* {
+    font-family: Outfit;
+    font-weight: lighter;
+    margin: 0;
+    padding: 0;
+}
+main {
+    display: grid;
+    grid-template-columns: 406px 406px 406px;
+    gap: 30px;
+    margin-top: 50px;
+    text-align: left;
+    justify-content: center;
+}
+h2 {
+    font-size: 16px;
+    margin-left: 17px;
+    margin-top: 21px;
+}
+p {
+  font-size: 14px;
+    color: #a5a5a5 ;
+    margin-right: 19px;
+
+}
+article {
+    border-width: 1px;
+    border-style: solid;
+    border-color: whitesmoke;
+    max-width: 406px;
+}
+.author {
+    display: inline-flex;
+    margin-left: 17px;
+    margin-top: 18px;
+    margin-bottom: 21px;
+}
+.img {
+    width: 406px;
+    height: 280px;
+}
+.img1 {
+    background: url(../pr18/img/one12.png);
+    background-size: cover;
+}
+.img2 {
+    background: url(../pr18/img/two.png);
+    background-size: cover;
+}
+.img3 {
+    background: url(../pr18/img/three.png);
+    background-size: cover;
+}
+.txt {
+    margin-left: 17px;
+    margin-bottom: 21px;
+    
+}
+.pers {
+    background: url(../pr18/img/pers.png) ;
+    background-size: cover;
+    width: 13px;
+    height: 15px;
+    margin-right: 9px;
+}
+.eye {
+    background: url(../pr18/img/eye.png) ;
+    background-size: cover;
+    width: 19px;
+    height: 13px;
+    margin-right: 8px;
+    margin-top: 2px;
+}

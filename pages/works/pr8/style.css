@@ -1,0 +1,70 @@
+.wraper {
+    width: 60%;
+    margin: 0 auto;
+}
+
+main {
+    border: 1px solid cyan;
+}
+main ul {
+    background-color: cyan;
+}
+main li, main li a {
+    display: inline-block;
+}
+main li a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 20px;
+}
+ul {
+    padding: 0;
+    margin: 0;
+}
+li {
+    display: inline-block;
+}
+main li a:hover {
+    background-color: white;
+    color: black;
+}
+* {
+    color: #4700cc;
+}
+h2 {
+    color: #22009b ;
+}
+p {
+    text-indent: 50px;
+    line-height: 33px;
+    text-align: justify;
+    margin: 0;
+    font-size: 17px;
+    padding: 0 10px;
+}
+p a {
+    font-weight: bold;
+}
+footer nav {
+    text-align: center;
+    margin: 20px 0;
+}
+footer li a {
+    color: #22009b ;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Arial;
+    font-size: 13px;
+    padding: 0 10px;
+}
+footer li a:hover{
+    text-decoration: none;
+    color: #000;
+}
+h1, h2 {
+    color: #22009b;
+    text-align: center;
+}

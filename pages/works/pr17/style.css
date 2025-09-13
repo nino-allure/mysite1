@@ -1,0 +1,143 @@
+
+@font-face {
+  font-family: "Quicksand";
+  src:
+    local("Trickster"),
+    url("../pr17/font/Quicksand-VariableFont_wght.ttf") format("opentype")
+}
+*{
+    text-decoration: none;
+}
+body {
+    margin: 0;
+    font-family: Quicksand;
+}
+.wrapper {
+    width: 480px;
+
+}
+header {
+    background: url(../pr17/img/headerback.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+
+}
+.burg {
+    width: 40px;
+    height: 25px;
+    background: url(../pr17/img/3blocks.png);
+    background-size: cover;
+    margin-top: 14px;
+    margin-bottom: 12px;
+    margin-right: 295px;
+}
+.srch {
+    width: 27px;
+    height: 30px;
+    background: url(../pr17/img/lupa.png);
+    background-size: cover;
+    margin-top: 14px;
+    margin-bottom: 12px;
+    margin-right: 21px;
+}
+.pfp {
+    width: 50px;
+    height: 46px;
+    background: url(../pr17/img/pfp.png);
+    background-size: cover;
+    margin-top: 4px;
+}
+.con {
+    display: inline-flex;
+    margin-top: 24px;
+    margin-left: 27px;
+}
+h1 {
+    margin-top: 19px;
+    font-size: 30px;
+    margin-left: 27px;
+    font-weight: bolder;
+}
+.flw {
+    margin-left: 44px;
+    font-size: 14px;
+    display: inline-flex;
+    gap: 85px;
+}
+
+h3 {
+    font-size: 12px;
+}
+p {
+    font-size: 8px;
+    color: gray;
+}
+.prof {
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 135px 135px 135px 135px;
+    column-gap: 68px;
+    row-gap: 38px;
+    text-align: center;
+    justify-content: center;
+
+}
+main {
+    margin-top: 22px;
+}
+.pf {
+    width: 72px ;
+    height: 72px;
+    margin-left:15px;
+
+}
+.pfone1 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+.pfone2 {
+    background: url(../pr17/img/maurin.png);
+    background-size: cover;
+}
+.pfone3 {
+    background: url(../pr17/img/eilen.png);
+    background-size: cover;
+}
+.pfone4 {
+    background: url(../pr17/img/pfp.png);
+    background-size: cover;
+}
+.pfone5 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+.pfone6 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+.pfone7 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+.pfone8 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+.pfone9 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+.pfone10 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+.pfone11 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+.pfone12 {
+    background: url(../pr17/img/james.png);
+    background-size: cover;
+}
+
